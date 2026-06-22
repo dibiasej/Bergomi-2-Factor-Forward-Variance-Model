@@ -1,0 +1,1 @@
+This project contains a ipynb with code for pricing options under Bergomis 2 factor stochastic volatility model from both papers smile dynamics 2 and 3. In the papers Bergomi models forward variance instead of instantaneous variance like most stochastic vol models have, this allows for more control of the forward skew, vol-of-vol term structure/smile and spot/vol correlation. 
